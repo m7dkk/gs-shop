@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عوينات النور | فحص بصر ونظارات طبية وشمسية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الهيدر وقائمة التنقل -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">عوينات النور</div>
+            <button id="menu-btn" class="menu-toggle" aria-label="فتح القائمة">☰</button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية (Home)</a></li>
+                    <li><a href="about.html">من نحن (About)</a></li>
+                    <li><a href="index.html#contact">تواصل معنا (Contact)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main>
+        <!-- 1. قسم الرئيسية (Home) -->
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>رؤية أوضح لحياة أجمل مع عوينات النور</h1>
+                <p>نقدم أحدث تقنيات فحص البصر بالكمبيوتر وتشكيلة واسعة من الإطارات الطبية والشمسية الأصلية في بغداد.</p>
+                <a href="#contact" class="btn">احجز موعد فحص الآن</a>
+            </div>
+        </section>
+
+        <!-- قسم مختصر للخدمات -->
+        <section class="services">
+            <div class="container">
+                <h2>خدماتنا المتميزة</h2>
+                <div class="services-grid">
+                    <div class="card">
+                        <h3>فحص البصر الدقيق</h3>
+                        <p>فحص شامل للنظر بأحدث الأجهزة الإلكترونية على يد أخصائيين معتمدين.</p>
+                    </div>
+                    <div class="card">
+                        <h3>العدسات الطبية</h3>
+                        <p>تجهيز كافة أنواع العدسات (الحماية من الأشعة الزرقاء، المضغوطة، والمتلونة).</p>
+                    </div>
+                    <div class="card">
+                        <h3>النظارات الشمسية</h3>
+                        <p>تشكيلة من أرقى الماركات العالمية الأصلية مع ضمان الحماية الكاملة من الأشعة فوق البنفسجية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. قسم من نحن (About) -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>من نحن ورسالتنا</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>تأسست <strong>عوينات النور</strong> لتقديم أفضل خدمات الرعاية البصرية في العراق. رسالتنا هي الدمج بين الدقة الطبية العالية والأناقة العصرية لضمان راحة عينيك بأفضل الأسعار.</p>
+                        
+                        <h3>أوقات الدوام والخدمات المتوفرة:</h3>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>اليوم</th>
+                                    <th>ساعات العمل</th>
+                                    <th>الخدمة المتوفرة</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>السبت - الأربعاء</td>
+                                    <td>10:00 صباحاً - 9:00 مساءً</td>
+                                    <td>فحص بصر + تجهيز نظارات</td>
+                                </tr>
+                                <tr>
+                                    <td>الخميس</td>
+                                    <td>10:00 صباحاً - 10:00 مساءً</td>
+                                    <td>فحص بصر + عروض خاصة</td>
+                                </tr>
+                                <tr>
+                                    <td>الجمعة</td>
+                                    <td>4:00 عصراً - 9:00 مساءً</td>
+                                    <td>مبيعات وصيانة الإطارات</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="about-image">
+                       
+                     <img src="glass.png" alt="صورة داخلية لمحل عوينات النور تظهر رفوف النظارات الطبية والشمسية">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. قسم تواصل معنا (Contact) -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>تواصل معنا</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>معلومات المحل</h3>
+                        <p><strong>العنوان:</strong>بابل - كريطعه -  ة</p>
+                        <p><strong>رقم الهاتف:</strong> 07701234567</p>
+                        <p><strong>البريد الإلكتروني:</strong> info@alnoor-optics.iq</p>
+                    </div>
+
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">الاسم الكامل:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">الموضوع:</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">الرسالة:</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">إرسال الرسالة</button>
+                        <p id="form-feedback" class="feedback-msg"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2026 - عوينات النور للبصريات</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
