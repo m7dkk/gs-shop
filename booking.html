@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز موعد | عوينات النور</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .booking {
+            max-width: 650px;
+            margin: 50px auto;
+            padding: 25px;
+        }
+
+        .booking h2 {
+            text-align: center;
+            color: #0f172a;
+        }
+
+        .booking form {
+            display: block;
+        }
+
+        .booking input,
+        .booking select,
+        .booking textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .booking label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .booking button {
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container header-content">
+        <div class="logo">عوينات النور</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="index.html#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="booking">
+    <div class="container">
+
+        <h2>حجز موعد فحص البصر</h2>
+
+        <form id="bookingForm">
+
+            <label>الاسم الكامل:</label>
+            <input type="text" id="name" required>
+
+            <label>رقم الهاتف:</label>
+            <input type="tel" id="phone" required>
+
+            <label>نوع الخدمة:</label>
+            <select id="service" required>
+                <option value="">اختر الخدمة</option>
+                <option>فحص البصر</option>
+                <option>استشارة طبية</option>
+                <option>شراء نظارات</option>
+                <option>فحص العدسات</option>
+            </select>
+
+            <label>تاريخ الموعد:</label>
+            <input type="date" id="date" required>
+
+            <label>وقت الموعد:</label>
+            <input type="time" id="time" required>
+
+            <label>ملاحظات إضافية:</label>
+            <textarea id="notes" rows="4"></textarea>
+
+            <button type="submit" class="btn">
+                تأكيد طلب الحجز
+            </button>
+
+            <p id="result"></p>
+
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>جميع الحقوق محفوظة © 2026 - عوينات النور للبصريات</p>
+    </div>
+</footer>
+
+<script>
+document.getElementById("bookingForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    document.getElementById("result").textContent =
+        "تم تسجيل طلبك في الصفحة بنجاح.";
+
+    document.getElementById("result").style.color = "green";
+});
+</script>
+
+</body>
+</html>
